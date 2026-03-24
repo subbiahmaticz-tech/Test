@@ -3,7 +3,7 @@ package progr;
 public class numreverse {
 
 	public static void main(String[] args) {
-		int num = 123456789;
+		int num = 830032034;
 		int reverse = 0;
 		
 		while(num != 0) {
